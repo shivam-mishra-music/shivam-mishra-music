@@ -2,7 +2,7 @@
 
 I build AI-powered web apps, with a focus on on-device inference and interfaces that make models useful.
 
-[Portfolio](https://shivam-mishra-music.github.io/MyPortfolio/) · [VisionIQ live demo]([https://visioniq-six.vercel.app/studio/](https://visioniq-six.vercel.app/))
+[Portfolio](https://shivam-mishra-music.github.io/MyPortfolio/) · [VisionIQ live demo]([https://visioniq-six.vercel.app/])
 
 ## Featured project · VisionIQ
 
